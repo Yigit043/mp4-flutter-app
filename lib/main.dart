@@ -14,7 +14,7 @@ import 'package:speech_to_text/speech_to_text.dart' as stt;
 
 // Default addresses. Both can be changed in the app with the settings button.
 const String defaultLocalServer = 'http://192.168.137.1:5000'; // my PC (Windows mobile hotspot)
-const String defaultCloudServer = 'http://VM-IP:8000'; // the cloud VM, set in Task 2
+const String defaultCloudServer = 'http://158.158.126.67:8000'; // the cloud VM (Azure)
 
 // Colours of the Mini Project 3 design.
 const Color bg = Color(0xFF0F1020);
